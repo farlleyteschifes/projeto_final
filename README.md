@@ -31,7 +31,7 @@ Descompacte o `.zip` e abra o arquivo `index.html` no navegador.
 
 ## Créditos e apoio
 
-- Imagens: não foram utilizadas imagens externas no layout; o arquivo `docs/esboco.jpg` foi criado especificamente para representar o planejamento visual do projeto
+- Imagem do início: [“A laptop computer sitting on top of a desk”](https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-desk-ysZnFnexwRE), de [Alexander Nrjwolf](https://unsplash.com/@nrjwolf), usada gratuitamente sob a [Unsplash License](https://unsplash.com/license). A imagem é carregada no hero por meio do CDN do Unsplash.
 - Fontes: [Google Fonts](https://fonts.google.com/), nas famílias Manrope e DM Mono
 - Apoio usado: documentação oficial do [Bootstrap](https://getbootstrap.com/docs/5.3/) para componentes e classes responsivas, além de apoio de IA para organização do código e revisão da estrutura do projeto
 
