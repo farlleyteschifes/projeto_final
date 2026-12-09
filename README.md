@@ -39,3 +39,4 @@ Descompacte o `.zip` e abra o arquivo `index.html` no navegador.
 
 - Repositório no GitHub: https://github.com/farlleyteschifes/projeto_final
 - Site publicado: publicado
+- Link da pagina publicada da pagina publicada: https://farlleyteschifes.github.io/projeto_final/
